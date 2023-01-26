@@ -1,0 +1,10 @@
+Una esfera tridimensional se imprime dentro de un círculo, de esta forma podemos entender que todos los puntos del objeto que se encuentren dentro de la esfera, siempre van a formar parte de la impresión dentro del área de un círculo que represente al objeto de un Plano PAED.
+
+La formulación matemática para describir el comportamiento del mapa cuando se quiere representar una rotación de la esfera de destino como input para imprimir los puntos del plano visibles según la posición que deben ocupar dentro del círculo de impresión 2D es:
+
+* Utilizar una matriz de rotación para rotar los puntos en el espacio 3D según el ángulo de rotación especificado. Una matriz de rotación en 3 dimensiones se puede calcular utilizando las funciones trigonométricas para rotar los puntos en el eje X, Y y Z.
+* Proyectar los puntos rotados en el espacio 3D al espacio 2D utilizando una matriz de proyección. La proyección se puede realizar a través de una perspectiva o una proyección ortográfica.
+* Utilizar la posición 2D proyectada de cada punto para determinar si está dentro o fuera del círculo de impresión 2D.
+En cuanto a si es necesario crear una librería para agilizar los cálculos necesarios en la impresión de puntos, es posible que sea útil si se están haciendo muchas operaciones matemáticas complejas y se requiere un alto rendimiento. Sin embargo, si el programa no está trabajando con un gran número de puntos o si no se requiere un rendimiento específico, no es necesario crear una librería específica.
+
+Además, es cierto que una esfera 3D siempre va a ocupar el espacio interior de un círculo 2D, y el mapa de bits contiene la información de las distancias de cada punto de los arcos de la superficie de la esfera original. Sin embargo, es importante tener en cuenta que el mapa de bits solo contiene información sobre los puntos visibles, ya que los puntos no visibles son omitidos en el cálculo para determinar la posición de los puntos del mapa en el interior del círculo.
